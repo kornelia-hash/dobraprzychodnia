@@ -1,1 +1,62 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+/* kolor tła, tekstu i rodzaj czciinki */
 
+header {
+   background-color: #b7e4f9;
+    text-align: center;
+    padding: 30px;
+}
+/* kolor nagłówka, wysrodkowanie tekstu */
+
+nav {
+    background-color: #d9f0fc;
+    padding: 15px;
+}  
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+/* list style usuwa kropki z listy, display elementy obok siebie, justify content wysrodkowywuje elementy*/
+
+nav a {
+    text-decoration: none;
+    color: #24566b;
+    font-weight: bold;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #28708c;
+    text-align: center;
+}
+
+h3 {
+    color: #3986a3;
+}
+
+/* Wygląd przycisku formularza */
+input[type="submit"] {
+    background-color: #28708c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Zmiana koloru przycisku po najechaniu -hover*/
+input[type="submit"]:hover {
+    background-color: #1b5269;
+}
