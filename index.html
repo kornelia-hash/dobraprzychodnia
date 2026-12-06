@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <!--doctype informuje,ze uzywamy html5, a html lang rozpoczyna strone i ustawia jezyk pl-->
+  <head>
+   <!--miejsce na info o stronie--> 
+    
+    <meta charset="UTF-8">
+    <!--zeby były poslkie znaki-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--zeby strona była dopasowana do szerokosci ekranu-->
+
+    <title>DobraPrzychodnia</title>
+    <!--tytul w przegladarce-->
+
+    <link rel="stylesheet" href="style.css">
+    <!--połaczenie HTML z CSS-->
+    <!-- meta i link nie potzrebuja znacznika zamykającego(znaczniki puste)--> 
+  </head>
+  
+  <body>
+   <!--widoczne dla uzytkownika--> 
+
+    <header>
+      <h1>DobraPrzychodnia</h1>
+      <p>Zdrowie i opieka blisko Ciebie</p>
+    </header>
+
+    <nav>
+      <h2>Menu</h2>
+      <ul>
+     <li><a href="#oferta">Oferta</a></li>
+     <li><a href="#lekarze">Lekarze</a></li>
+     <li><a href="#rejestracja">Rejestracja</a></li>
+     <li><a href="#dostepnosc">Dostępność</a></li>
+     <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+<!--nawigacja naszego menu:robimy liste z ktorej mozna przechodzic do różnych czesci strony
+    a-link,href-gdzie prowadzi link, ul tworzy całą liste,a li jeden elemnt listy-->
+
+    <main>
+      <section id="oferta">
+        <h2>Nasza oferta</h2>
+        <p>
+          Zapewniamy opiekę medyczną dla wszystkich. Dbamy o zdrowie, komfort i potrzeby naszych pacjentów.
+        </p>
+        <ul>
+          <li>Konsultacje lekarza rodzinnego</li>
+          <li>Badania profilaktyczne</li>
+          <li>Konsultacje specjalistyczne</li>
+          <li>Badania laboratoryjne</li>
+        </ul>
+      </section>
+
+      <section id="lekarze">
+        <h2>Nasz zespół specjalistów</h2>
+        
+        <ul>
+          <li>Lekarz rodzinny</li>
+          <li>Internista</li>
+          <li>Pediatra</li>
+          <li>Lekarz medycyny pracy</li>
+          <li>Okulista</li>
+          <li>Laryngolog</li>
+          <li>Reumatolog</li>
+          <li>Psychiatra</li>
+          <li>Psychiatra dziecięcy</li>
+          <li>Psycholog</li>
+          <li>Endokrynolog</li>
+          <li>Ginekolog</li>
+        </ul>  
+      </section>
+
+      <section id="rejestracja">
+        <h2>Rejestracja na wizytę</h2>
+
+        <form>
+        <label for="imie">Imię:</label>
+        <input type="text" id="imie" name="imie"><br>
+        
+        <label for="nazwisko">Nazwisko:</label>
+        <input type="text" id="nazwisko" name="nazwisko"><br>
+  <!--text oznacza ze bedzie mozna wpisac tekst juz poza kodem-->
+
+        <label for="telefon">Numer telefonu:</label>
+        <input type="tel" id="telefon" name="telefon"><br>
+
+        <label for="email">Adres e-mail:</label>
+        <input type="email" id="email" name="email">
+        <p id="blad-email"></p>
+  <!--bład w mailu gdy bedzie źle podany-->
+
+        <h3>Wybierz specjalistę:</h3>
+          <input type="radio" id="rodzinny" name="lekarz" value="Rodzinny">
+          <label for="rodzinny">Lekarz rodzinny</label><br>
+
+          <input type="radio" id="internista" name="lekarz" value="Internista">
+          <label for="internista">Internista</label><br>
+
+          <input type="radio" id="pediatra" name="lekarz" value="Pediatra">
+          <label for="pediatra">Pediatra</label><br>
+
+          <input type="radio" id="medycyna-pracy" name="lekarz" value="Lekarz medycyny pracy">
+          <label for="medycyna-pracy">Lekarz medycyny pracy</label><br>
+
+          <input type="radio" id="okulista" name="lekarz" value="Okulista">
+          <label for="okulista">Okulista</label><br>
+          
+          <input type="radio" id="laryngolog" name="lekarz" value="Laryngolog">
+          <label for="laryngolog">Laryngolog</label><br>
+          
+          <input type="radio" id="reumatolog" name="lekarz" value="Reumatolog">
+          <label for="reumatolog">Reumatolog</label><br>
+          
+          <input type="radio" id="psychiatra" name="lekarz" value="Psychiatra">
+          <label for="psychiatra">Psychiatra</label><br>
+          
+          <input type="radio" id="psychiatra-dzieciecy" name="lekarz" value="Psychiatra dziecięcy">
+          <label for="psychiatra-dzieciecy">Psychiatra dziecięcy</label><br>
+          
+          <input type="radio" id="psycholog" name="lekarz" value="Psycholog">
+          <label for="psycholog">Psycholog</label><br>
+          
+          <input type="radio" id="endokrynolog" name="lekarz" value="Endokrynolog">
+          <label for="endokrynolog">Endokrynolog</label><br>
+          
+          <input type="radio" id="ginekolog" name="lekarz" value="Ginekolog">
+          <label for="ginekolog">Ginekolog</label><br>
+
+  <!--br to przejscie do nowej linii, radio-okrągłe pole, label wyswietla tekst obok pola-->
+      <input type="submit" value="Umów wizytę">
+  <!-- sumbit tworzy przycisk wysyłający formularz, a value ustawia tekst widoczny na  przycisku-->
+
+        </form>
+      </section>
+
+      <section id="dostepnosc">
+        <h2>Dostępność przychodni</h2>
+        <p>
+          Nasza przychodnia dba o komfort wszystkich pacjentów.
+        </p>
+
+        <h3>Godziny otwarcia</h3>
+        <ul>
+          <li>Poniedziałek - piątek: 8:00-18:00</li>
+          <li>Sobota: 9:00-13:00</li>
+          <li>Niedziela: nieczynne</li>
+        </ul>
+
+        <h3>Udogodnienia</h3>
+        <ul>
+          <li>Możliwość kontaktu telefonicznego</li>
+          <li>Możliwość umówienia wizyty przez formularz</li>
+        </ul>
+
+      </section>
+
+      <section id="kontakt">
+        <h2>Skonsultuj się z nami</h2>
+        <p>
+          Adres: ul. Zdrowia 10, 80-001 Gdańsk
+        </p>
+        <p>
+          Telefon: 111 222 444
+        </p>
+        <p>
+          E-mail: kontakt@dobraprzychodnia.pl
+        </p>
+
+      </section>
+      
+    </main>
+
+    <footer>
+      <!--stopka z info końcowymi-->
+      <p>&copy; 2026 DobraPrzychodnia. Wszelkie prawa zastrzeżone.</p>
+      <!--&copy wyswietla symbol c w kólku(prawa autorskie)-->
+    </footer>
+    
+  </body>
+</html>
