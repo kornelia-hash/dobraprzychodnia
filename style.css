@@ -1,63 +1,40 @@
 body {
-    background-color: #FFB6C1;
-    font-family: Quicksand, sans-serif;
-    color: #1F2937;
+    background-color: #F6F4EA;
+    font-family: Arial, sans-serif;
+    color: #354438;
 }
-/* kolor tła, tekstu i rodzaj czciinki */
 
 header {
-   background-color: #FFC0CB;
-    color: #fff;
-    text-align: center;
-    padding: 30px;
+    background-color: #D8DDC8;
+    color: #354438;
 }
-/* kolor nagłówka, wysrodkowanie tekstu */
 
 nav {
-    background-color: #5F9EA0;
-    padding: 15px;
-}  
-nav ul {
-    list-style-type: none;
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-}
-/* list style usuwa kropki z listy, display elementy obok siebie, justify content wysrodkowywuje elementy*/
-
-nav a {
-    text-decoration: none;
-    color: #fff;
-    font-weight: bold;
+    background-color: #536B50;
 }
 
 section {
-    background-color: #fff;
-    margin: 20px;
-    padding: 25px;
-    border-radius: 10px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
 }
 
 h2 {
-    color: #000000;
-    text-align: center;
+    color: #536B50;
 }
 
 h3 {
-    color: #2e7d32;
+    color: #71866A;
 }
 
-/* Wygląd przycisku formularza */
-input[type="submit"] {
-    background-color: #4CAF50;
+button, input[type="submit"] {
+    background-color: #536B50;
     color: white;
-    padding: 12px 25px;
     border: none;
     border-radius: 8px;
+    padding: 12px 22px;
     cursor: pointer;
 }
 
-/* Zmiana koloru przycisku po najechaniu -hover*/
-input[type="submit"]:hover {
-    background-color: #2e7d32;
+button:hover, input[type="submit"]:hover {
+    background-color: #354438;
 }
