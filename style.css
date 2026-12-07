@@ -1,12 +1,12 @@
 body {
-    background-color: #FFF8DC;
+    background-color: #FFB6C1;
     font-family: Arial, sans-serif;
     color: #1F2937;
 }
 /* kolor tła, tekstu i rodzaj czciinki */
 
 header {
-   background-color: #003767;
+   background-color: #FFC0CB;
     color: #fff;
     text-align: center;
     padding: 30px;
@@ -39,7 +39,7 @@ section {
 }
 
 h2 {
-    color: #003767;
+    color: #000000;
     text-align: center;
 }
 
