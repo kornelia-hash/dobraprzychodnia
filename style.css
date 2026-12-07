@@ -7,19 +7,35 @@ body {
 header {
     background-color: #D8DDC8;
     color: #354438;
+    text-align: center;
+    padding: 30px;
 }
 
 nav {
     background-color: #536B50;
+    padding: 15px;
 }
 
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
 section {
     background-color: #FFFFFF;
-    border-radius: 15px;
+    margin:20px;
+    padding: 25px;
+    border-radius: 10px;
 }
 
 h2 {
     color: #536B50;
+    text-align: center;
 }
 
 h3 {
