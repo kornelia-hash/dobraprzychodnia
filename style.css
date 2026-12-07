@@ -1,6 +1,6 @@
 body {
     background-color: #FFB6C1;
-    font-family: Arial, sans-serif;
+    font-family: Quicksand, sans-serif;
     color: #1F2937;
 }
 /* kolor tła, tekstu i rodzaj czciinki */
@@ -14,7 +14,7 @@ header {
 /* kolor nagłówka, wysrodkowanie tekstu */
 
 nav {
-    background-color: #333;
+    background-color: #696969;
     padding: 15px;
 }  
 nav ul {
